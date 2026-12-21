@@ -1,8 +1,8 @@
-# pacific-fr-west-papua-thales-arms-transfers-master-litigation
+# pacific-fr-west-papua-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `FR` - **Location:** `ID-West-Papua` (West Papua theater; PNG-theater items explicitly labeled) - **Event:** French defense hardware & surveillance in Indonesian-administered West Papua + French energy/civil-aviation footprint in Papua New Guinea
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `pacific-us-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1 (`<track>-<continent>-<offending-nation>-<location>-<event>`): see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `pacific-us-west-papua-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1 (`<track>-<continent>-<offending-nation>-<location>-<event>`): see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 
