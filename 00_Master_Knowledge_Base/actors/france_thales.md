@@ -1,6 +1,6 @@
 # Actor Register — France ("Tallis" / Thales, Airbus, Dassault, Nexter, TotalEnergies)
 
-> **Repo split provenance (owner directive 2026-12-18):** migrated from `current-pacific-us-id-west-papua-december-2026-unrest` into this repo (`current-pacific-fr-id-west-papua-thales-arms-transfers`). Claim IDs FR-01..13 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows. PNG-theater items (FR-10..13) keep their PNG labels.
+> **Repo split provenance (owner directive 2026-12-18):** migrated from `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` into this repo (`moana-melanesia-fr-id-west-papua-thales-arms-transfers-master-litigation`). Claim IDs FR-01..13 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows. PNG-theater items (FR-10..13) keep their PNG labels.
 
 **Note on name:** "Tallis" is a phonetic rendering of **Thales**.
 **Theaters:** Two — (1) Indonesian-administered **West Papua** (weapons/hardware tied to
